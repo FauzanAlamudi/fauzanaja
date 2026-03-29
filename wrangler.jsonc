@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fauzanaja",
+  "main": "_worker.js",
+  "compatibility_date": "2025-09-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "ALLOWED_ORIGINS": "https://fauzanaja.my.id,https://www.fauzanaja.my.id",
+    "APP_GAS_URL": "https://script.google.com/macros/s/AKfycbyoS6GC7iFaDq0lrMwA4QxoNY1MLPJO9GdUIi7Geq04LYPk7brt014kMeFrwbKDl-Jlug/exec",
+    "MOOTA_GAS_URL": "https://script.google.com/macros/s/AKfycbyoS6GC7iFaDq0lrMwA4QxoNY1MLPJO9GdUIi7Geq04LYPk7brt014kMeFrwbKDl-Jlug/exec",
+    "MOOTA_TOKEN": "TOKEN MOOTA"
+  }
+}
